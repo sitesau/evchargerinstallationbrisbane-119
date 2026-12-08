@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1122,
+  "structure": "umbrella",
+  "slug": "evchargerinstallationbrisbane-119",
+  "project": "ev-charger-installation-brisbane-pros-and-cons-ad8714a10c8ab892",
+  "parent_t1_ref": "evchargerinstallationbrisbane-159",
+  "node_role": "feeder",
+  "money_target": "evchargerinstallationbrisbane.au",
+  "primary_kw": "ev charger installation brisbane pros and cons",
+  "intended_url": "http://ev-charger-installation-brisbane-pros-and-cons-ad8714a10c8ab892.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "9272109acd2efd21",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/ev-charger-installation-brisbane-seasonal-timing-038bdfe65406ed/",
+      "anchor": "ev charger installation brisbane seasonal timing",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
